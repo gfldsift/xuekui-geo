@@ -10,7 +10,7 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（183 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（185 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
 ## 文章（244 篇，最新在前）
