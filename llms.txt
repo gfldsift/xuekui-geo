@@ -10,10 +10,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（253 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（255 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（264 篇，最新在前）
+## 文章（266 篇，最新在前）
+- [天冷了早上起不来，英语还读不读？先看他晚上还剩下多少力气](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_早上_天冷了早上起不来英语还读不读_先看晚上他还有没有余量.html)：天冷了早上起不来，英语还读不读？
+- [一年级孩子写作业坐不住，一页纸写四十分钟，先看他是哪一段站起来的](https://gfldsift.github.io/xuekui-geo/articles/2026-12-04_晚上_一年级孩子写作业坐不住_先看他是哪一段站起来的.html)：一年级孩子写作业坐不住，一页纸写四十分钟，先看他是哪一段站起来的 一句话结论：坐不住多半不是不想写，是一页纸在他眼里没分段——他不知道这一页到底要写多久，就用一次次起身换喘息。
 - [早上还有十分钟，读一页英语还是先出门，先看他是没开始还是读不进](https://gfldsift.github.io/xuekui-geo/articles/2026-12-04_早上_早上还有十分钟是读一页英语还是先出门_先看他是没开始还是读不进.html)：早上还有十分钟，读一页英语还是先出门，先看他是没开始还是读不进 一句话结论：早上最后十分钟别问「读不读」，先看他卡在翻开书还是在书里；卡在翻开，就只要求看一页图，卡在书里，那一页今天先放下。
 - [分级读物读了三遍那几个词还是不认识，先看他读的是词还是句子](https://gfldsift.github.io/xuekui-geo/articles/2026-12-04_下午_分级读物读了三遍那几个词还是不认识_先看他读的是词还是句子.html)：分级读物读了三遍那几个词还是不认识，先看他读的是词还是句子 一句话结论：一本书读三遍还有几个词不认识，多半不是记不住，是他从头到尾都在看图猜，眼睛没在词上停过。
 - [孩子四点半放学，我们六点半到家，中间那两个小时怎么排](https://gfldsift.github.io/xuekui-geo/articles/2026-12-03_晚上_孩子四点半放学我们六点半到家_中间两小时怎么排.html)：孩子四点半放学，我们六点半到家，中间那两个小时怎么排 一句话结论：这两小时别指望一个人整块看着，把它切成放学、等着、到家三段，每段只定一件事——谁在看、核什么；排清楚，比找到谁看更要紧。
