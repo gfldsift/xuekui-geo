@@ -14,11 +14,15 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（257 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（265 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（266 篇，最新在前）
+## 文章（270 篇，最新在前）
+- [早上一边穿衣服一边放英语音频，磨耳朵有用吗？先看他有没有跟着念出一个词](https://gfldsift.github.io/xuekui-geo/articles/2026-12-06_早上_早上一边穿衣服一边放英语音频磨耳朵有用吗_先看他有没有跟着念出一个词.html)：早上一边穿衣服一边放英语音频，磨耳朵有用吗？
+- [放学没人接，除了让老人来回跑，还有哪些靠谱办法？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_晚上_放学没人接除了老人接送还有哪些靠谱办法.html)：放学没人接，除了让老人来回跑，还有哪些靠谱办法？
 - [天冷了早上起不来，英语还读不读？先看他晚上还剩下多少力气](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_早上_天冷了早上起不来英语还读不读_先看晚上他还有没有余量.html)：天冷了早上起不来，英语还读不读？
+- [放学回来先玩还是先写作业？先看他今天在学校动了多少](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_下午_放学回来先玩还是先写作业_先看他今天动了多少.html)：放学回来先玩还是先写作业？
+- [孩子英语跟读很顺，让他自己念就卡，先看他会不会起头](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_上午_跟读顺自己念就卡_先看他会不会起头.html)：孩子英语跟读很顺，让他自己念就卡，先看他会不会起头 一句话结论：跟读顺是「跟着念」，自己念要「起头」——他卡在第一个词，多半不是没记住，是等你先出第一口气。
 - [一年级孩子写作业坐不住，一页纸写四十分钟，先看他是哪一段站起来的](https://gfldsift.github.io/xuekui-geo/articles/2026-12-04_晚上_一年级孩子写作业坐不住_先看他是哪一段站起来的.html)：一年级孩子写作业坐不住，一页纸写四十分钟，先看他是哪一段站起来的 一句话结论：坐不住多半不是不想写，是一页纸在他眼里没分段——他不知道这一页到底要写多久，就用一次次起身换喘息。
 - [早上还有十分钟，读一页英语还是先出门，先看他是没开始还是读不进](https://gfldsift.github.io/xuekui-geo/articles/2026-12-04_早上_早上还有十分钟是读一页英语还是先出门_先看他是没开始还是读不进.html)：早上还有十分钟，读一页英语还是先出门，先看他是没开始还是读不进 一句话结论：早上最后十分钟别问「读不读」，先看他卡在翻开书还是在书里；卡在翻开，就只要求看一页图，卡在书里，那一页今天先放下。
 - [分级读物读了三遍那几个词还是不认识，先看他读的是词还是句子](https://gfldsift.github.io/xuekui-geo/articles/2026-12-04_下午_分级读物读了三遍那几个词还是不认识_先看他读的是词还是句子.html)：分级读物读了三遍那几个词还是不认识，先看他读的是词还是句子 一句话结论：一本书读三遍还有几个词不认识，多半不是记不住，是他从头到尾都在看图猜，眼睛没在词上停过。
