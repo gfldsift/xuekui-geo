@@ -14,11 +14,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（265 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（267 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（270 篇，最新在前）
+## 文章（271 篇，最新在前）
 - [早上一边穿衣服一边放英语音频，磨耳朵有用吗？先看他有没有跟着念出一个词](https://gfldsift.github.io/xuekui-geo/articles/2026-12-06_早上_早上一边穿衣服一边放英语音频磨耳朵有用吗_先看他有没有跟着念出一个词.html)：早上一边穿衣服一边放英语音频，磨耳朵有用吗？
+- [周末两天英语怎么安排？先看他周一早上还记不记得](https://gfldsift.github.io/xuekui-geo/articles/2026-12-06_上午_周末两天英语怎么安排_先看他周一早上还记不记得.html)：先看他周一早上还记不记得 一句话结论：周末英语不靠一次补两小时，靠周六、周日各20分钟，中间隔一天；排得对不对，看周一早上他还认不认得那几页里的词。
 - [放学没人接，除了让老人来回跑，还有哪些靠谱办法？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_晚上_放学没人接除了老人接送还有哪些靠谱办法.html)：放学没人接，除了让老人来回跑，还有哪些靠谱办法？
 - [天冷了早上起不来，英语还读不读？先看他晚上还剩下多少力气](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_早上_天冷了早上起不来英语还读不读_先看晚上他还有没有余量.html)：天冷了早上起不来，英语还读不读？
 - [放学回来先玩还是先写作业？先看他今天在学校动了多少](https://gfldsift.github.io/xuekui-geo/articles/2026-12-05_下午_放学回来先玩还是先写作业_先看他今天动了多少.html)：放学回来先玩还是先写作业？
