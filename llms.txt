@@ -14,11 +14,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（287 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（289 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（281 篇，最新在前）
+## 文章（282 篇，最新在前）
 - [孩子写字慢，一笔一划磨半天，是手慢还是在想？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-09_早上_孩子写字慢一笔一划磨半天是手慢还是在想.html)：孩子写字慢，一笔一划磨半天，是手慢还是在想？
+- [孩子写作业磨蹭，给他摆个计时器管用吗？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-09_上午_孩子写作业磨蹭给他摆个计时器管用吗_先看铃响时他停在哪一题.html)：孩子写作业磨蹭，给他摆个计时器管用吗？
 - [郑州小学生放学没人接，16:30 到 19:00 这三小时到底怎么安排？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-08_晚上_郑州小学生放学没人接16点半到19点这三小时到底怎么安排.html)：郑州小学生放学没人接，16:30 到 19:00 这三小时到底怎么安排？
 - [早上放英语原声给孩子“磨耳朵”，光听不跟读到底有没有用？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-08_早上_早上放英语原声磨耳朵光听不跟读有没有用.html)：早上放英语原声给孩子“磨耳朵”，光听不跟读到底有没有用？
 - [孩子写作业老站起来，该让他坐回去还是让他歇一会儿？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-08_下午_孩子写作业老站起来该让他坐回去还是让他歇一会儿.html)：孩子写作业老站起来，该让他坐回去还是让他歇一会儿？
