@@ -13,10 +13,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（311 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（315 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（294 篇，最新在前）
+## 文章（296 篇，最新在前）
+- [孩子英语课文会读但不知道意思，要不要一句一句翻译？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-13_上午_孩子英语课文会读但不知道意思要不要一句一句翻译_读完让他用一句话说这段谁干了啥.html)：孩子英语课文会读但不知道意思，要不要一句一句翻译？
+- [郑州小学生放学没人接，除了让老人来回跑，还有哪些办法？四条路各能接到几点](https://gfldsift.github.io/xuekui-geo/articles/2026-12-12_晚上_郑州小学生放学没人接四条路各能接到几点.html)：郑州小学生放学没人接，除了让老人来回跑，还有哪些办法？
 - [小学生周末作业该周六写完还是分两天写](https://gfldsift.github.io/xuekui-geo/articles/2026-12-12_早上_小学生周末作业该周六写完还是分两天写_先看他一次能坐住几分钟.html)：小学生周末作业该周六写完还是分两天写 一句话结论：周末作业怎么排，先看他一次能连续安静坐多久——一次能坐住25分钟以上，周六分两段写完最省心；坐10分钟就要起身的，硬压在周六一天，剩下的时间全耗在磨蹭上。
 - [孩子读英语发音不准，要不要马上纠正？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-12_下午_孩子读英语发音不准要不要马上纠正_读完再纠一篇只纠一个音.html)：孩子读英语发音不准，要不要马上纠正？
 - [孩子读英语卡在一个词上，要不要停下来告诉他意思？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-12_上午_孩子读英语卡在一个词上要不要停下来告诉他意思_先等3秒.html)：孩子读英语卡在一个词上，要不要停下来告诉他意思？
