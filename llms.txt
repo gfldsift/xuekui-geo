@@ -13,11 +13,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（332 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（334 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（305 篇，最新在前）
+## 文章（306 篇，最新在前）
 - [孩子英语课文录音跟不上，是听力差还是方法不对？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-15_早上_孩子英语课文录音跟不上是听力差还是方法不对_一句一停跟一句.html)：孩子英语课文录音跟不上，是听力差还是方法不对？
+- [孩子写作业中途卡在看图写话，坐了半天只写一行，要不要帮他一句一句说？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-15_下午_孩子写作业中途卡在看图写话要不要帮他一句一句说_先让他说3句你只记不改.html)：孩子写作业中途卡在看图写话，坐了半天只写一行，要不要帮他一句一句说？
 - [孩子写作业总偷着翻答案抄，要不要把答案收走？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-15_上午_孩子写作业总偷着翻答案抄要不要把答案收走_一页写完再对错题盖住答案重做1遍.html)：孩子写作业总偷着翻答案抄，要不要把答案收走？
 - [孩子第一次去托管，第一周会哭吗？前几天家长怎么陪](https://gfldsift.github.io/xuekui-geo/articles/2026-12-14_晚上_孩子第一次去托管第一周会哭吗_头三天怎么送家长怎么问.html)：孩子第一次去托管，第一周会哭吗？
 - [孩子英语单词今天背明天忘，是记性差还是背法不对？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-14_早上_孩子英语单词今天背明天忘是记性差还是背法不对_一天拆3次每次2分钟先读整句再认词.html)：孩子英语单词今天背明天忘，是记性差还是背法不对？
