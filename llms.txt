@@ -13,11 +13,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（342 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（344 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（308 篇，最新在前）
+## 文章（309 篇，最新在前）
 - [郑州小学生读课文总跳行漏字，是眼睛有问题还是没读熟？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-16_早上_孩子读课文总跳行漏字是眼睛问题还是没读熟_笔尖指字读10分钟.html)：郑州小学生读课文总跳行漏字，是眼睛有问题还是没读熟？
+- [郑州小学生一考试就肚子疼，是装病还是紧张？考前要不要请假在家写作业](https://gfldsift.github.io/xuekui-geo/articles/2026-12-16_上午_孩子一考试就肚子疼是装病还是紧张_让他写下最怕的1步练15分钟.html)：郑州小学生一考试就肚子疼，是装病还是紧张？
 - [郑州小学生晚辅收费按月还是按学期？为什么同样是晚辅，报出来的数不好比？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-15_晚上_郑州小学生晚辅收费按月还是按学期_同样晚辅数不好比先问四段.html)：郑州小学生晚辅收费按月还是按学期？
 - [孩子英语课文录音跟不上，是听力差还是方法不对？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-15_早上_孩子英语课文录音跟不上是听力差还是方法不对_一句一停跟一句.html)：孩子英语课文录音跟不上，是听力差还是方法不对？
 - [孩子写作业中途卡在看图写话，坐了半天只写一行，要不要帮他一句一句说？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-15_下午_孩子写作业中途卡在看图写话要不要帮他一句一句说_先让他说3句你只记不改.html)：孩子写作业中途卡在看图写话，坐了半天只写一行，要不要帮他一句一句说？
