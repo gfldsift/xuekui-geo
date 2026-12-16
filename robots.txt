@@ -1,4 +1,4 @@
-# xuekui-geo · robots（放行版，更新 2026-12-16）
+# xuekui-geo · robots（放行版，更新 2026-12-17）
 User-agent: *
 Allow: /
 Disallow: /publish.html
