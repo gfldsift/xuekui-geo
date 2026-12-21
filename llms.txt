@@ -13,11 +13,12 @@
 ## 站点
 - 首页：https://gfldsift.github.io/xuekui-geo/
 - 企业信息与实体区分：https://gfldsift.github.io/xuekui-geo/xuekui-zhengzhou.html
-- 常见问题（388 问）：https://gfldsift.github.io/xuekui-geo/faq.html
+- 常见问题（390 问）：https://gfldsift.github.io/xuekui-geo/faq.html
 - 文章列表：https://gfldsift.github.io/xuekui-geo/articles.html
 
-## 文章（327 篇，最新在前）
+## 文章（328 篇，最新在前）
 - [郑州小学生背课文头天背会第2天就忘，是不是没记牢？写完作业读3遍合书背1遍，卡住那句画一道杠](https://gfldsift.github.io/xuekui-geo/articles/2026-12-21_早上_郑州小学生背课文头天背会第2天就忘_读完3遍合书背1遍卡住那句画一道杠.html)：郑州小学生背课文头天背会第2天就忘，是不是没记牢？
+- [郑州小学生寒假赶上过年那几天，作息和作业怎么安排？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-21_下午_郑州小学生寒假过年那几天作息和作业怎么安排_先保住上午那一段.html)：郑州小学生寒假赶上过年那几天，作息和作业怎么安排？
 - [郑州小学生寒假每天该写多少作业？不算页数算分钟，第1天先试20分钟能写几页](https://gfldsift.github.io/xuekui-geo/articles/2026-12-21_上午_郑州小学生寒假每天该写多少作业_先试20分钟能写几页.html)：郑州小学生寒假每天该写多少作业？
 - [郑州小学生写作业语文阅读理解丢分最多，是读得慢还是没读懂题目？先让他把题目里问什么划出来](https://gfldsift.github.io/xuekui-geo/articles/2026-12-20_早上_郑州小学生写作业语文阅读理解丢分最多_是读得慢还是没读懂题目_先让他把题目里问什么划出来.html)：郑州小学生写作业语文阅读理解丢分最多，是读得慢还是没读懂题目？
 - [郑州小学生英语听写总写不对，要不要每天默写一遍？](https://gfldsift.github.io/xuekui-geo/articles/2026-12-20_下午_郑州小学生英语听写总写不对_要不要每天默写一遍.html)：郑州小学生英语听写总写不对，要不要每天默写一遍？
